@@ -54,14 +54,14 @@
   position: relative; display: grid; grid-template-columns: 24px 1fr auto; align-items: center; gap: var(--s-3);
   padding: var(--s-2) var(--s-3); margin-top: var(--s-1); border-radius: var(--r-sm); overflow: hidden; min-height: 40px;
 }
-.board-row .fill { position: absolute; left: 0; top: 0; bottom: 0; width: var(--w, 0); background: #2a62c9; }
+.board-row .fill { position: absolute; left: 0; top: 0; bottom: 0; width: var(--w, 0); background: var(--accent-line); }
 .board-row > :not(.fill) { position: relative; }
 .board-row .b-pos { color: var(--text-muted); font-variant-numeric: tabular-nums; }
 .board-row.p1 .b-pos { color: var(--c-gold); font-weight: 700; }
-.board-row.p2 .b-pos { color: #dbe6f5; font-weight: 700; }  /* lighter silver for the solid bar */
+.board-row.p2 .b-pos { color: var(--c-silver); font-weight: 700; }
 .board-row.p3 .b-pos { color: #ffa366; font-weight: 700; }  /* lighter bronze so it stays readable on the solid bar */
 .board-row .b-name { font-family: var(--font-mono); font-weight: 500; font-size: var(--fs-title); line-height: 1.2; min-width: 0; }
-.board-row .b-name small { display: block; font-family: var(--font-mono); font-size: var(--fs-caption); font-weight: 400; color: #c9d6ee; }
+.board-row .b-name small { display: block; font-family: var(--font-mono); font-size: var(--fs-caption); font-weight: 400; color: var(--text-muted); }
 .board-row .b-pts { font-weight: 700; font-variant-numeric: tabular-nums; }
 
 /* ---------- schedule (accordion, raceweek F1 page pattern) ---------- */
