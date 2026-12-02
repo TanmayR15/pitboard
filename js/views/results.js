@@ -74,35 +74,16 @@ function renderResults() {
       box.appendChild(el("div", { class: "empty", text: "No cars match your search or class." }));
     } else {
       const winLaps = Math.max(0, ...rows.map((r) => r.laps || 0));
-      /* Interval = gap to the car directly ahead. The API gives each car's gap to the winner, so the
-         interval is the difference between neighbouring cars. Lapped cars only carry the time they
-         crossed the line after the winner, which is comparable only within the same laps-down group;
-         the first car of such a group has no derivable interval, so it shows laps down instead. */
-      const toSec = (t) => {
-        const m = /^\+(?:(\d+):)?(\d+(?:\.\d+)?)$/.exec(t || "");
-        return m ? (m[1] ? Number(m[1]) * 60 : 0) + Number(m[2]) : null;
-      };
-      const fmtGap = (x) => {
-        const v = Math.round(x * 1000) / 1000;
-        if (v >= 60) { const mm = Math.floor(v / 60); return `+${mm}:${(v - mm * 60).toFixed(3).padStart(6, "0")}`; }
-        return `+${v.toFixed(3)}`;
-      };
-      const gapMap = new Map();
-      let prev = null;
-      rows.forEach((r) => {
-        const sec = toSec(r.time);
-        const down = winLaps && r.laps != null ? winLaps - r.laps : 0;
-        if (isGtwc()) { gapMap.set(r, r.time || ""); return; }
-        if (sec === null) {
-          gapMap.set(r, r.time || "");
-          if (!prev && (r.pos || 0) === 1 && r.time) prev = { sec: 0, down: 0 };
-          return;
+      /* The API gives lapped cars the time they crossed the line AFTER the winner, not a gap, so the
+         number resets (e.g. +22.479 under +59.323). Show laps down instead for those cars. */
+      const gapText = (r) => {
+        const t = r.time || "";
+        if (!isGtwc() && /^\+\d+(\.\d+)?$/.test(t) && r.laps != null && winLaps && r.laps < winLaps) {
+          const d = winLaps - r.laps;
+          return `+${d} ${d === 1 ? "Lap" : "Laps"}`;
         }
-        if (prev && prev.down === down) gapMap.set(r, fmtGap(sec - prev.sec));
-        else gapMap.set(r, down > 0 ? `+${down} ${down === 1 ? "Lap" : "Laps"}` : (r.time || ""));
-        prev = { sec, down };
-      });
-      const gapText = (r) => gapMap.get(r) ?? (r.time || "");
+        return t;
+      };
       const body = shown.map((r, i) => {
         const pos = r.pos || i + 1;
         return el("tr", { class: pos <= 3 ? "p" + pos : "" }, [
@@ -117,14 +98,14 @@ function renderResults() {
       });
       box.appendChild(dataTable([
         { text: "Pos" }, { text: "No." }, { text: "Drivers" }, { text: "Team" },
-        { text: isGtwc() ? "Car" : "", hide: true }, { text: isGtwc() ? "Best lap" : "Time / interval", num: true }, { text: "Laps", num: true },
+        { text: isGtwc() ? "Car" : "", hide: true }, { text: isGtwc() ? "Best lap" : "Time / gap", num: true }, { text: "Laps", num: true },
       ], body));
       if (state.resQuery.trim() || active !== "ALL") {
         box.appendChild(note(`Showing ${shown.length} of ${rows.length}. ${isGtwc() ? "Positions are the official overall ones." : "Positions are the official class positions."}`));
       }
       box.appendChild(note(isGtwc()
         ? "Best lap is each car's fastest lap. The official table does not list total race times or gaps."
-        : "Time / interval is the winner's race time, then each driver's gap to the car directly ahead. The first lapped car of each group shows laps down. Drivers who did not finish show their status."));
+        : "Time / gap is the winner's race time, then each lead-lap driver's gap behind the winner, then laps down for lapped cars. Drivers who did not finish show their status."));
     }
     holder.appendChild(box);
   };
