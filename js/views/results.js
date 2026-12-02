@@ -73,6 +73,17 @@ function renderResults() {
     } else if (shown.length === 0) {
       box.appendChild(el("div", { class: "empty", text: "No cars match your search or class." }));
     } else {
+      const winLaps = Math.max(0, ...rows.map((r) => r.laps || 0));
+      /* The API gives lapped cars the time they crossed the line AFTER the winner, not a gap, so the
+         number resets (e.g. +22.479 under +59.323). Show laps down instead for those cars. */
+      const gapText = (r) => {
+        const t = r.time || "";
+        if (!isGtwc() && /^\+\d+(\.\d+)?$/.test(t) && r.laps != null && winLaps && r.laps < winLaps) {
+          const d = winLaps - r.laps;
+          return `+${d} ${d === 1 ? "Lap" : "Laps"}`;
+        }
+        return t;
+      };
       const body = shown.map((r, i) => {
         const pos = r.pos || i + 1;
         return el("tr", { class: pos <= 3 ? "p" + pos : "" }, [
@@ -81,7 +92,7 @@ function renderResults() {
           el("td", { class: "name" }, (r.drivers || "").split(/,\s*/).filter(Boolean).map((d) => el("div", { text: d }))),
           el("td", { class: "sub", text: r.team || "" }),
           el("td", { class: "sub hide-sm", text: r.model || "" }),
-          el("td", { class: "num", text: r.time || "" }),
+          el("td", { class: "num", text: gapText(r) }),
           el("td", { class: "num", text: r.laps != null ? String(r.laps) : "" }),
         ]);
       });
@@ -94,7 +105,7 @@ function renderResults() {
       }
       box.appendChild(note(isGtwc()
         ? "Best lap is each car's fastest lap. The official table does not list total race times or gaps."
-        : "Time / gap is the winner's race time, then each driver's gap behind the winner. Drivers who did not finish show their status."));
+        : "Time / gap is the winner's race time, then each lead-lap driver's gap behind the winner, then laps down for lapped cars. Drivers who did not finish show their status."));
     }
     holder.appendChild(box);
   };
