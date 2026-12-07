@@ -1038,19 +1038,19 @@
    "tables": {
     "overall/overall": {
      "drivers": {
-      "andrea kimi antonelli": 427,
-      "max verstappen": 316,
-      "george russell": 282,
-      "lewis hamilton": 275,
-      "lando norris": 274,
-      "charles leclerc": 256,
-      "oscar piastri": 182,
-      "isack hadjar": 126,
+      "andrea kimi antonelli": 442,
+      "max verstappen": 341,
+      "george russell": 294,
+      "lando norris": 284,
+      "lewis hamilton": 283,
+      "charles leclerc": 262,
+      "oscar piastri": 200,
+      "isack hadjar": 130,
       "liam lawson": 91,
-      "pierre gasly": 52,
+      "pierre gasly": 54,
       "arvid lindblad": 38,
       "franco colapinto": 35,
-      "oliver bearman": 23,
+      "oliver bearman": 24,
       "gabriel bortoleto": 15,
       "nico hulkenberg": 14,
       "carlos sainz": 11,
@@ -1065,13 +1065,13 @@
       "rafael camara": 0
      },
      "teams": {
-      "mercedes": 709,
-      "ferrari": 531,
-      "red bull": 456,
-      "mclaren": 456,
+      "mercedes": 736,
+      "ferrari": 545,
+      "red bull": 485,
+      "mclaren": 484,
       "rb f1 team": 116,
-      "alpine f1 team": 87,
-      "haas f1 team": 31,
+      "alpine f1 team": 89,
+      "haas f1 team": 32,
       "audi": 29,
       "williams": 16,
       "aston martin": 7,
@@ -1081,5 +1081,5 @@
    }
   }
  ],
- "updated": "2026-12-06 02:40 UTC"
+ "updated": "2026-12-07 02:50 UTC"
 }

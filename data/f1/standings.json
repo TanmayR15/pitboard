@@ -8,56 +8,56 @@
       "pos": 1,
       "name": "Andrea Kimi Antonelli",
       "team": "Mercedes",
-      "total": 427,
+      "total": 442,
       "wins": 10
      },
      {
       "pos": 2,
       "name": "Max Verstappen",
       "team": "Red Bull",
-      "total": 316,
-      "wins": 4
+      "total": 341,
+      "wins": 5
      },
      {
       "pos": 3,
       "name": "George Russell",
       "team": "Mercedes",
-      "total": 282,
+      "total": 294,
       "wins": 3
      },
      {
       "pos": 4,
-      "name": "Lewis Hamilton",
-      "team": "Ferrari",
-      "total": 275,
-      "wins": 1
+      "name": "Lando Norris",
+      "team": "McLaren",
+      "total": 284,
+      "wins": 3
      },
      {
       "pos": 5,
-      "name": "Lando Norris",
-      "team": "McLaren",
-      "total": 274,
-      "wins": 3
+      "name": "Lewis Hamilton",
+      "team": "Ferrari",
+      "total": 283,
+      "wins": 1
      },
      {
       "pos": 6,
       "name": "Charles Leclerc",
       "team": "Ferrari",
-      "total": 256,
+      "total": 262,
       "wins": 1
      },
      {
       "pos": 7,
       "name": "Oscar Piastri",
       "team": "McLaren",
-      "total": 182,
+      "total": 200,
       "wins": 0
      },
      {
       "pos": 8,
       "name": "Isack Hadjar",
       "team": "Red Bull",
-      "total": 126,
+      "total": 130,
       "wins": 0
      },
      {
@@ -71,7 +71,7 @@
       "pos": 10,
       "name": "Pierre Gasly",
       "team": "Alpine F1 Team",
-      "total": 52,
+      "total": 54,
       "wins": 0
      },
      {
@@ -92,7 +92,7 @@
       "pos": 13,
       "name": "Oliver Bearman",
       "team": "Haas F1 Team",
-      "total": 23,
+      "total": 24,
       "wins": 0
      },
      {
@@ -184,25 +184,25 @@
      {
       "pos": 1,
       "name": "Mercedes",
-      "total": 709,
+      "total": 736,
       "wins": 13
      },
      {
       "pos": 2,
       "name": "Ferrari",
-      "total": 531,
+      "total": 545,
       "wins": 2
      },
      {
       "pos": 3,
       "name": "Red Bull",
-      "total": 456,
-      "wins": 4
+      "total": 485,
+      "wins": 5
      },
      {
       "pos": 4,
       "name": "McLaren",
-      "total": 456,
+      "total": 484,
       "wins": 3
      },
      {
@@ -214,13 +214,13 @@
      {
       "pos": 6,
       "name": "Alpine F1 Team",
-      "total": 87,
+      "total": 89,
       "wins": 0
      },
      {
       "pos": 7,
       "name": "Haas F1 Team",
-      "total": 31,
+      "total": 32,
       "wins": 0
      },
      {
@@ -251,5 +251,5 @@
    }
   }
  },
- "updated": "2026-11-30 02:54 UTC"
+ "updated": "2026-12-07 02:50 UTC"
 }

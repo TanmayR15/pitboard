@@ -6504,7 +6504,241 @@
      ]
     }
    ]
+  },
+  {
+   "id": "abu-dhabi-gp",
+   "round": 23,
+   "name": "Abu Dhabi GP",
+   "cup": "Grand Prix",
+   "sessions": [
+    {
+     "id": "main-race",
+     "name": "Race",
+     "rows": [
+      {
+       "pos": 1,
+       "car": "3",
+       "drivers": "Max Verstappen",
+       "team": "Red Bull",
+       "model": "",
+       "time": "1:27:36.635",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 2,
+       "car": "81",
+       "drivers": "Oscar Piastri",
+       "team": "McLaren",
+       "model": "",
+       "time": "+1.672",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 3,
+       "car": "12",
+       "drivers": "Andrea Kimi Antonelli",
+       "team": "Mercedes",
+       "model": "",
+       "time": "+2.315",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 4,
+       "car": "63",
+       "drivers": "George Russell",
+       "team": "Mercedes",
+       "model": "",
+       "time": "+9.533",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 5,
+       "car": "1",
+       "drivers": "Lando Norris",
+       "team": "McLaren",
+       "model": "",
+       "time": "+13.790",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 6,
+       "car": "44",
+       "drivers": "Lewis Hamilton",
+       "team": "Ferrari",
+       "model": "",
+       "time": "+15.802",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 7,
+       "car": "16",
+       "drivers": "Charles Leclerc",
+       "team": "Ferrari",
+       "model": "",
+       "time": "+17.050",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 8,
+       "car": "6",
+       "drivers": "Isack Hadjar",
+       "team": "Red Bull",
+       "model": "",
+       "time": "+23.772",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 9,
+       "car": "10",
+       "drivers": "Pierre Gasly",
+       "team": "Alpine F1 Team",
+       "model": "",
+       "time": "+1:14.443",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 10,
+       "car": "87",
+       "drivers": "Oliver Bearman",
+       "team": "Haas F1 Team",
+       "model": "",
+       "time": "+1:23.174",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 11,
+       "car": "43",
+       "drivers": "Franco Colapinto",
+       "team": "Alpine F1 Team",
+       "model": "",
+       "time": "+1:25.366",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 12,
+       "car": "27",
+       "drivers": "Nico Hülkenberg",
+       "team": "Audi",
+       "model": "",
+       "time": "+1:26.310",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 13,
+       "car": "30",
+       "drivers": "Liam Lawson",
+       "team": "RB F1 Team",
+       "model": "",
+       "time": "+1:26.852",
+       "laps": 58,
+       "cls": ""
+      },
+      {
+       "pos": 14,
+       "car": "55",
+       "drivers": "Carlos Sainz",
+       "team": "Williams",
+       "model": "",
+       "time": "+25.512",
+       "laps": 57,
+       "cls": ""
+      },
+      {
+       "pos": 15,
+       "car": "51",
+       "drivers": "Rafael Camara",
+       "team": "Haas F1 Team",
+       "model": "",
+       "time": "+27.573",
+       "laps": 57,
+       "cls": ""
+      },
+      {
+       "pos": 16,
+       "car": "14",
+       "drivers": "Fernando Alonso",
+       "team": "Aston Martin",
+       "model": "",
+       "time": "+28.556",
+       "laps": 57,
+       "cls": ""
+      },
+      {
+       "pos": 17,
+       "car": "23",
+       "drivers": "Alexander Albon",
+       "team": "Williams",
+       "model": "",
+       "time": "+29.295",
+       "laps": 57,
+       "cls": ""
+      },
+      {
+       "pos": 18,
+       "car": "18",
+       "drivers": "Lance Stroll",
+       "team": "Aston Martin",
+       "model": "",
+       "time": "+47.508",
+       "laps": 57,
+       "cls": ""
+      },
+      {
+       "pos": 19,
+       "car": "11",
+       "drivers": "Sergio Pérez",
+       "team": "Cadillac F1 Team",
+       "model": "",
+       "time": "+11.733",
+       "laps": 56,
+       "cls": ""
+      },
+      {
+       "pos": 20,
+       "car": "5",
+       "drivers": "Gabriel Bortoleto",
+       "team": "Audi",
+       "model": "",
+       "time": "Retired",
+       "laps": 36,
+       "cls": ""
+      },
+      {
+       "pos": 21,
+       "car": "77",
+       "drivers": "Valtteri Bottas",
+       "team": "Cadillac F1 Team",
+       "model": "",
+       "time": "Retired",
+       "laps": 23,
+       "cls": ""
+      },
+      {
+       "pos": 22,
+       "car": "41",
+       "drivers": "Arvid Lindblad",
+       "team": "RB F1 Team",
+       "model": "",
+       "time": "Retired",
+       "laps": 0,
+       "cls": ""
+      }
+     ]
+    }
+   ]
   }
  ],
- "updated": "2026-11-30 02:54 UTC"
+ "updated": "2026-12-07 02:50 UTC"
 }
